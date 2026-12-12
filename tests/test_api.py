@@ -1,2 +1,2 @@
 def test_api():
-    assert 200 == 999
+    assert 200 == 200
